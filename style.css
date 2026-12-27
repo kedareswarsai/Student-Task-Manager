@@ -1,0 +1,99 @@
+* {
+  box-sizing: border-box;
+}
+
+html,
+body {
+  margin: 0;
+  padding: 0;
+  font-family: system-ui, -apple-system, sans-serif;
+}
+
+.app {
+  display: flex;
+  min-height: 100vh;
+}
+
+nav {
+  background-color: rgb(254, 253, 252);
+  width: 300px;
+  flex-shrink: 0;
+  display: flex;
+  flex-direction: column;
+  gap: 12px;
+  padding: 20px;
+  border-right: 1px solid rgb(205, 202, 198);
+}
+
+#main {
+  flex: 1;
+  min-height: 100vh;
+  display: flex;
+  flex-direction: column;
+  gap: 20px;
+  background-color: rgb(222, 220, 218);
+  padding: 24px 50px 50px;
+}
+
+#addbtn {
+  width: 200px;
+  height: 50px;
+  font-size: 20px;
+  background-color: goldenrod;
+  color: white;
+  border: none;
+  cursor: pointer;
+  border-radius: 8px;
+  position: fixed;
+  right: 30px;
+  top: 30px;
+}
+
+#taskForm {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+  width: min(600px, 100%);
+  background-color: rgb(239, 242, 244);
+  padding: 24px;
+  border-radius: 8px;
+}
+
+#taskInput {
+  flex: 1;
+  height: 38px;
+  padding: 0 12px;
+  font-size: 16px;
+}
+
+#submitbtn {
+  height: 38px;
+  padding: 0 18px;
+  font-size: 15px;
+  cursor: pointer;
+  border-radius: 6px;
+}
+
+#taskList {
+  display: flex;
+  flex-direction: column;
+  gap: 10px;
+  width: min(900px, 100%);
+  min-height: 50px;
+  padding: 16px;
+  background-color: goldenrod;
+  border-radius: 8px;
+
+  margin: 0;
+
+
+  border: 2px solid rgb(50, 50, 50);
+
+
+
+
+}
+
+.hidden {
+  display: none !important;
+}
